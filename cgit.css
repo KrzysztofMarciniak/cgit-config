@@ -907,3 +907,45 @@ div#cgit table.ssdiff td.space {
 div#cgit table.ssdiff td.space div {
 	min-height: 3em;
 }
+
+/* ---- dark monochrome terminal theme ---- */
+:root { color-scheme: dark; }
+html, body { margin: 0; background: #0a0a0a; color: #c8c8c8; }
+
+div#cgit, div#cgit *, div#cgit *:before, div#cgit *:after {
+	font-family: ui-monospace, "DejaVu Sans Mono", Menlo, Consolas, monospace !important;
+	color: #c8c8c8 !important;
+	background-color: transparent !important;
+	border-color: #444 !important;
+}
+div#cgit { background-color: #0a0a0a !important; min-height: 100vh; }
+div#cgit img { filter: grayscale(1) invert(1); }
+
+div#cgit a { color: #fff !important; }
+div#cgit a:hover, div#cgit a:focus { background-color: #fff !important; color: #000 !important; text-decoration: none; }
+div#cgit a:hover * { color: #000 !important; }
+
+div#cgit input, div#cgit select, div#cgit option {
+	background-color: #111 !important;
+	border: 1px solid #555;
+}
+
+div#cgit table.tabs td a.active,
+div#cgit table.list tr.logheader,
+div#cgit table.list th,
+div#cgit div.path,
+div#cgit table.stats th,
+div#cgit table.ssdiff td.hunk { background-color: #1c1c1c !important; }
+
+div#cgit table.list tr:hover, div#cgit table.list tr:hover td { background-color: #181818 !important; }
+div#cgit table.list tr.nohover:hover, div#cgit table.list tr.nohover:hover td { background-color: transparent !important; }
+
+/* diffs: added = bright, removed = dim and struck */
+div#cgit table.diff td div.add, div#cgit span.insertions, div#cgit td.add a { color: #fff !important; font-weight: bold; }
+div#cgit table.diff td div.del, div#cgit span.deletions, div#cgit td.del a { color: #777 !important; }
+div#cgit table.ssdiff td.add, div#cgit table.ssdiff td.add_dark, div#cgit table.ssdiff span.add { background-color: #2a2a2a !important; color: #fff !important; }
+div#cgit table.ssdiff td.del, div#cgit table.ssdiff td.del_dark, div#cgit table.ssdiff span.del { background-color: #161616 !important; color: #777 !important; text-decoration: line-through; }
+div#cgit table.ssdiff td.changed, div#cgit table.ssdiff td.changed_dark { background-color: #1f1f1f !important; }
+
+div#cgit table.diffstat td.graph td.add, div#cgit table.vgraph div.bar, div#cgit table.hgraph div.bar { background-color: #bbb !important; }
+div#cgit table.diffstat td.graph td.rem { background-color: #555 !important; }
