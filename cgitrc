@@ -1,4 +1,4 @@
-css=/cgit.css
+css=/custom.css
 logo=/cgit.png
 virtual-root=/
 remove-suffix=1
