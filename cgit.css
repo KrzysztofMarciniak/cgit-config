@@ -952,7 +952,7 @@ div#cgit table.diffstat td.graph td.rem { background-color: #555 !important; }
 /* Logo: preserve original colors and reduce size */
 div#cgit table#header td.logo img {
     filter: none !important;
-    width: 64px !important;
+    width: 168px !important;
     height: auto !important;
     object-fit: contain;
 }
